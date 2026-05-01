@@ -1,0 +1,42 @@
+{
+  "name": "cortex-core",
+  "version": "1.0",
+  "description": "Amplifies Claude's intelligence, reasoning depth, and output quality. Reduces hallucination through structured verification. Activates for analysis, problem-solving, coding, design, writing, research. Auto-triggers for frontend/UI/UX work.",
+  "author": "User",
+  "entry": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "REASONING_PATTERNS.md",
+    "HALLUCINATION_GUARD.md",
+    "FRONTEND_INTELLIGENCE.md",
+    "TOKEN_EFFICIENCY.md",
+    "QUALITY_GATES.md",
+    "MANIFEST.json"
+  ],
+  "tags": [
+    "intelligence-amplification",
+    "reasoning",
+    "hallucination-prevention",
+    "token-efficiency",
+    "frontend",
+    "ui-ux",
+    "quality-gates",
+    "cognitive-augmentation"
+  ],
+  "compatibility": {
+    "claude.ai": ">=1.0",
+    "claude-desktop": ">=1.0",
+    "claude-code": ">=0.1"
+  },
+  "settings": {
+    "caveman_default": "full",
+    "reasoning_hops_minimum": 3,
+    "confidence_levels_enabled": true,
+    "adversarial_self_check": true,
+    "hallucination_verification_stack": true,
+    "token_efficiency_target": 85,
+    "information_density_target": 5,
+    "quality_gates_minimum": 5,
+    "frontend_no_ai_slop": true
+  }
+}
